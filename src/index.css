@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@font-face {
+    font-family: 'Pretendard Variable';
+    src: url('/assets/fonts/PretendardVariable.woff2') format('woff2');
+    font-weight: 45 920;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'HSJandari';
+    src: url('/font/HSJandari-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@theme {
+  --color-base: #E7DFD8;
+  --color-primary: #E7DFD8;
+  --color-primary-dark: #A67C52;
+  --color-background: #F8F6F4;
+  --color-surface: #FFFFFF;
+  --color-bg-base: #FDFBF9;
+  --color-text-main: #423E3B;
+  --color-text-muted: #827A73;
+  --color-text-sub: #827A73;
+  --color-text-highlight: #2A2826;
+  --color-secondary: #423E3B;
+  --color-accent: #E7DFD8;
+  --color-point: #B57E42;
+  --color-point-strong: #2A2826;
+  --font-sans: 'Pretendard Variable', 'Pretendard', 'Inter', 'Noto Sans KR', system-ui, -apple-system, sans-serif;
+  --font-heading: 'HSJandari', 'Pretendard Variable', 'Pretendard', sans-serif;
+}
+
+body {
+  background-color: #F8F6F4;
+  color: #423E3B;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbar for better visual experience */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D7CEC5;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B08968;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: normal;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "만장일치 - 통인시장 대시보드",
+  "description": "시장과 사람을 잇다, 만장일치로! 통인시장 엽전도시락 및 AI 추천 코스 가이드 대시보드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
